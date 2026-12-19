@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pytest>=7          # tests/
+pygments>=2.17     # tools/make_code_screenshots.py
+pillow>=10         # tools/make_code_screenshots.py

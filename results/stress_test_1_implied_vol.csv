@@ -1,0 +1,9 @@
+regime,solver,iterations,residual,sigma_error,status
+A: ATM call,Bisection,48,1.7053025658242404e-13,2.6645352591003757e-15,converged
+A: ATM call,Newton-Raphson,3,0.0,2.7755575615628914e-17,converged
+A: ATM call,Hybrid,3,0.0,2.7755575615628914e-17,converged
+A: ATM call,Brent (SciPy),6,0.0,1.942890293094024e-16,converged
+B: deep OTM call,Bisection,42,7.860379014346108e-13,4.696798505676725e-13,converged
+B: deep OTM call,Newton-Raphson,2,nan,nan,diverged
+B: deep OTM call,Hybrid,10,5.329070518200751e-15,1.7208456881689926e-15,converged
+B: deep OTM call,Brent (SciPy),20,4.440892098500626e-16,2.220446049250313e-16,converged

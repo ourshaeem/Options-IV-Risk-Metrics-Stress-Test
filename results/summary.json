@@ -1,0 +1,58 @@
+{
+  "stress_test_1": {
+    "newton_atm_iters": 3,
+    "bisection_atm_iters": 48,
+    "bisection_otm_iters": 42,
+    "newton_otm_status": "diverged",
+    "newton_otm_iters": 2,
+    "hybrid_otm_iters": 10,
+    "hybrid_otm_residual": 5.329070518200751e-15,
+    "brent_otm_iters": 20,
+    "chain_quoted": 266,
+    "chain_newton_failures": 122,
+    "chain_hybrid_failures": 0,
+    "chain_hybrid_max_sigma_err": 6.915024108877788e-13,
+    "trap_message": "FloatingPointError: underflow encountered in exp"
+  },
+  "stress_test_2": {
+    "true_var": 1.0188634396571168,
+    "naive_f64_1e8": 1.6385638563856386,
+    "naive_f64_1e8_err": 0.6082271602788851,
+    "naive_f64_1e9": 0.0,
+    "welford_f64_worst_err": 7.309294668616077e-09,
+    "two_pass_f64_worst_err": 2.615203527710711e-15,
+    "naive_f32_5000": 3.277127742767334,
+    "naive_f32_10000": -13.108510971069336,
+    "welford_f32_10000": 1.018885850906372,
+    "welford_f32_10000_err": 2.2402362222418167e-05,
+    "drift_recursive_worst": 0.005772060760146533,
+    "drift_kahan_worst": 5.73247911451604e-08
+  },
+  "stress_test_3": {
+    "kappa_raw_9999": 34068.21416870822,
+    "kappa_reg_9999": 53.67482565744385,
+    "swing_raw_9999": 16.386169434831288,
+    "swing_reg_9999": 0.000654562018235993,
+    "kappa_ratio": 634.7149478627789,
+    "swing_ratio": 25033.79202934975,
+    "w_raw_9999": [
+      24.15355871896886,
+      -0.1858831664123605,
+      -22.9676755525565
+    ],
+    "gross_raw_9999": 47.30711743793772,
+    "not_pd_9999": 0.184,
+    "model_risk": {
+      "raw": [
+        0.1664590199212197,
+        0.24545420990211375
+      ],
+      "shrunk": [
+        0.17884708741505903,
+        0.17880813070282464
+      ],
+      "optimal": 0.17715513057358367
+    }
+  },
+  "environment": "Python 3.13.5, NumPy 2.5.5, SciPy 1.18.1, Matplotlib 3.11.2, macOS-27.0.1-arm64-arm-64bit-Mach-O"
+}
